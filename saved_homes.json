@@ -1,0 +1,30 @@
+[
+    {
+        "station": "P3",
+        "name": "test1"
+    },
+    {
+        "station": "P4",
+        "name": "rest"
+    },
+    {
+        "station": "P5",
+        "name": "new"
+    },
+    {
+        "station": "P6",
+        "name": "newhome"
+    },
+    {
+        "station": "P7",
+        "name": "new2"
+    },
+    {
+        "station": "P8",
+        "name": "park2"
+    },
+    {
+        "station": "P9",
+        "name": "ttt"
+    }
+]

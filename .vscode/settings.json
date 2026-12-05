@@ -1,0 +1,6 @@
+{
+    "powerquery.client.additionalSymbolsDirectories": [
+        "/home/amma/Desktop/inex_bot_HRI/.vscode/excel-pq-symbols",
+        "/home/amma/Downloads/Kerambot_mobile/TI_operator/.vscode/excel-pq-symbols"
+    ]
+}
